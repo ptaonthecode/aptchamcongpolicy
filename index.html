@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính sách Quyền riêng tư - PTA Chấm Công VN!</title>
+    <style>
+        :root {
+            --primary-color: #007AFF; /* Apple Blue */
+            --text-color: #333333;
+            --bg-color: #F2F2F7;
+            --container-bg: #FFFFFF;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: var(--container-bg);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .last-updated {
+            text-align: center;
+            color: #8E8E93;
+            font-size: 14px;
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #1C1C1E;
+            font-size: 20px;
+            border-bottom: 2px solid var(--bg-color);
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+
+        p, ul, li {
+            font-size: 16px;
+            color: #48484A;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight {
+            background-color: rgba(0, 122, 255, 0.1);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 500;
+            color: var(--primary-color);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 14px;
+            color: #8E8E93;
+            border-top: 1px solid var(--bg-color);
+            padding-top: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .container {
+                margin: 0;
+                border-radius: 0;
+                padding: 20px;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Chính sách Quyền riêng tư</h1>
+        <div class="last-updated">Cập nhật lần cuối: 23/03/2026</div>
+
+        <p>Chào mừng bạn đến với ứng dụng <strong>PTA Chấm Công VN!</strong> (được phát triển bởi Phan Tuấn Anh). Chúng tôi hiểu rằng quyền riêng tư của bạn là rất quan trọng. Chính sách này giải thích cách chúng tôi thu thập, sử dụng, bảo vệ và chia sẻ thông tin cá nhân của bạn khi bạn sử dụng ứng dụng của chúng tôi.</p>
+
+        <h2>1. Thông tin chúng tôi thu thập</h2>
+        <p>Để cung cấp dịch vụ chấm công và quản lý nhân sự hiệu quả, chúng tôi thu thập các loại thông tin sau:</p>
+        <ul>
+            <li><strong>Thông tin tài khoản & Hồ sơ:</strong> Bao gồm Họ và tên, Email, Số điện thoại, Ngày sinh, Số CCCD, Mã thẻ nhân viên, Quê quán, Địa chỉ trọ và các thông tin liên quan đến công việc (Nơi làm việc, Ca làm, Khu vực).</li>
+            <li><span class="highlight">Dữ liệu Vị trí (GPS):</span> Ứng dụng yêu cầu quyền truy cập vị trí của bạn <strong>chỉ khi bạn thực hiện thao tác chấm công</strong> để xác minh bạn đang ở đúng khu vực làm việc được chỉ định. Tọa độ (Vĩ độ/Kinh độ) và địa chỉ ước tính sẽ được lưu lại cùng với lịch sử chấm công của bạn.</li>
+            <li><span class="highlight">Camera và Hình ảnh:</span> Ứng dụng yêu cầu quyền sử dụng Camera để chụp ảnh selfie xác thực khi chấm công. Hình ảnh được lưu cục bộ trên thiết bị của bạn và có thể được lưu vào Thư viện ảnh (nếu bạn cấp quyền).</li>
+            <li><span class="highlight">Sinh trắc học (Face ID / Touch ID):</span> Chúng tôi sử dụng API xác thực sinh trắc học của Apple để giúp bạn khóa/mở khóa ứng dụng an toàn. <em>Dữ liệu khuôn mặt/vân tay của bạn không bao giờ rời khỏi thiết bị của bạn và chúng tôi không có quyền truy cập vào dữ liệu này.</em></li>
+        </ul>
+
+        <h2>2. Cách chúng tôi sử dụng thông tin</h2>
+        <p>Chúng tôi sử dụng thông tin thu thập được cho các mục đích sau:</p>
+        <ul>
+            <li>Tạo, xác thực và quản lý tài khoản người dùng của bạn (bao gồm xác thực qua OTP số điện thoại).</li>
+            <li>Ghi nhận thời gian, địa điểm và hình ảnh để xác minh việc đi làm/tan ca (Chấm công).</li>
+            <li>Tạo bảng chấm công, tính toán giờ làm việc, giờ tăng ca (OT) và quản lý đơn báo nghỉ.</li>
+            <li>Cung cấp dữ liệu báo cáo cho Quản trị viên (Admin) của doanh nghiệp/tổ chức nơi bạn làm việc.</li>
+            <li><strong>Trợ lý AI:</strong> Phân tích dữ liệu lịch sử chấm công thô (tổng số ngày đi làm, đi trễ, về sớm) để đưa ra nhận xét đánh giá điểm chuyên cần tự động.</li>
+        </ul>
+
+        <h2>3. Chia sẻ thông tin của bạn</h2>
+        <p>Chúng tôi cam kết <strong>không bán, không cho thuê</strong> thông tin cá nhân của bạn cho bên thứ ba. Thông tin của bạn chỉ được chia sẻ trong các trường hợp sau:</p>
+        <ul>
+            <li><strong>Với Quản trị viên (Admin):</strong> Nếu bạn là tài khoản "Doanh nghiệp", dữ liệu chấm công, báo nghỉ và hồ sơ của bạn sẽ được hiển thị cho Admin của hệ thống để phục vụ quản lý nhân sự và tính lương.</li>
+            <li><strong>Nhà cung cấp dịch vụ (Google Firebase):</strong> Chúng tôi sử dụng các dịch vụ của Google (Firebase Authentication, Firestore Database, Firebase Functions) để lưu trữ dữ liệu an toàn trên đám mây. Dữ liệu được mã hóa theo tiêu chuẩn của Google.</li>
+            <li><strong>Yêu cầu pháp lý:</strong> Chúng tôi có thể tiết lộ thông tin nếu pháp luật bắt buộc.</li>
+        </ul>
+
+        <h2>4. Quyền của bạn & Xóa dữ liệu</h2>
+        <p>Bạn có toàn quyền kiểm soát dữ liệu cá nhân của mình:</p>
+        <ul>
+            <li><strong>Cập nhật:</strong> Bạn có thể xem và chỉnh sửa thông tin cá nhân bất kỳ lúc nào trong mục "Tài khoản của tôi".</li>
+            <li><strong>Quyền thu hồi:</strong> Bạn có thể tắt quyền truy cập Vị trí, Camera hoặc Face ID thông qua phần Cài đặt (Settings) của điện thoại. Tuy nhiên, điều này có thể làm một số chức năng chấm công ngừng hoạt động.</li>
+            <li><span class="highlight">Xóa tài khoản vĩnh viễn:</span> Trong ứng dụng, bạn có thể vào <em>Tài khoản -> Xóa Tài khoản</em>. Hành động này sẽ xóa vĩnh viễn hồ sơ của bạn khỏi hệ thống xác thực và cơ sở dữ liệu của chúng tôi. Hành động này không thể hoàn tác.</li>
+        </ul>
+
+        <h2>5. Bảo mật dữ liệu</h2>
+        <p>Chúng tôi áp dụng các biện pháp bảo mật tiêu chuẩn ngành (thông qua nền tảng Google Firebase) để bảo vệ dữ liệu của bạn khỏi việc truy cập, thay đổi hoặc phá hủy trái phép. Tuy nhiên, không có phương thức truyền tải qua internet hoặc lưu trữ điện tử nào là an toàn 100%.</p>
+
+        <h2>6. Thay đổi chính sách</h2>
+        <p>Chúng tôi có thể cập nhật Chính sách Quyền riêng tư này theo thời gian để phản ánh các thay đổi trong ứng dụng. Khi có thay đổi lớn, chúng tôi sẽ thông báo cho bạn thông qua ứng dụng. Bạn nên kiểm tra lại trang này định kỳ để cập nhật thông tin.</p>
+
+        <h2>7. Liên hệ với chúng tôi</h2>
+        <p>Nếu bạn có bất kỳ câu hỏi hoặc thắc mắc nào về Chính sách Quyền riêng tư này, vui lòng liên hệ với nhà phát triển:</p>
+        <ul>
+            <li><strong>Nhà phát triển:</strong> Phan Tuấn Anh</li>
+            <li><strong>Email:</strong> <em>[tuananh37013@gmail.com]</em></li>
+        </ul>
+
+        <footer>
+            &copy; 2026 PTA Chấm Công VN! - Code By Phan Tuấn Anh. Bảo lưu mọi quyền.
+        </footer>
+    </div>
+
+</body>
+</html>
